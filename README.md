@@ -5,10 +5,7 @@ My notes and practice as I learn cybersecurity from scratch, aiming for a junior
 ## Folders
 
 - linux/: command cheat sheets and notes
-
-## Real projects
-
-- [Failed Login Detector](https://github.com/Lungelokhoza/failed-login-detector)
+- projects/: summaries of my projects, with links to each repository
 
 ## Notes
 
